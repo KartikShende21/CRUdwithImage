@@ -1,0 +1,12 @@
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\bin\Debug\net9.0\NavkarStudentModel.deps.json
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\bin\Debug\net9.0\NavkarStudentModel.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\bin\Debug\net9.0\NavkarStudentModel.pdb
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.csproj.AssemblyReference.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.GeneratedMSBuildEditorConfig.editorconfig
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.AssemblyInfoInputs.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.AssemblyInfo.cs
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.csproj.CoreCompileInputs.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\refint\NavkarStudentModel.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\NavkarStudentModel.pdb
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudentModel\obj\Debug\net9.0\ref\NavkarStudentModel.dll

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NavkarStudent.BussenesLayer\NavkarStudent.BussenesLayer.csproj" />
+    <ProjectReference Include="..\NavkarStudent.DataAccesLayer\NavkarStudent.DataAccesLayer.csproj" />
+    <ProjectReference Include="..\NavkarStudentModel\NavkarStudentModel.csproj" />
+  </ItemGroup>
+
+</Project>

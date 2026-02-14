@@ -1,0 +1,15 @@
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.GeneratedMSBuildEditorConfig.editorconfig
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.AssemblyInfoInputs.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.AssemblyInfo.cs
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.csproj.CoreCompileInputs.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\bin\Debug\net9.0\NavkarStudent.BussenesLayer.deps.json
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\bin\Debug\net9.0\NavkarStudent.BussenesLayer.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\bin\Debug\net9.0\NavkarStudent.BussenesLayer.pdb
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\bin\Debug\net9.0\NavkarStudentModel.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\bin\Debug\net9.0\NavkarStudentModel.pdb
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.csproj.AssemblyReference.cache
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarSt.C6BF9F45.Up2Date
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\refint\NavkarStudent.BussenesLayer.dll
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\NavkarStudent.BussenesLayer.pdb
+H:\vs2022\dotnetproject\NavkarStudent\NavkarStudent.BussenesLayer\obj\Debug\net9.0\ref\NavkarStudent.BussenesLayer.dll

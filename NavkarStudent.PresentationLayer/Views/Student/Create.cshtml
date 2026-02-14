@@ -1,0 +1,102 @@
+﻿@using NavkarStudentModel.ViewModels
+@model StudentPageViewModel
+
+<h2>Student Form</h2>
+
+<form method="post" enctype="multipart/form-data">
+
+    <input type="hidden" asp-for="Student.Id" />
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Student.Name" class="form-control" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Student.Email" class="form-control" />
+    </div>
+
+    <div>
+        <label>Address</label>
+        <input asp-for="Student.Address" class="form-control" />
+    </div>
+
+    <div>
+        <label>Annual Fees</label>
+        <input asp-for="Student.AnnualFees" class="form-control" />
+    </div>
+
+    <div>
+        <label>Upload PDF</label>
+        <input type="file"
+               asp-for="UploadFile"
+               accept="application/pdf"
+               class="form-control" />
+    </div>
+
+    <br />
+
+    @if (Model.Student.Id == 0)
+    {
+        <button type="submit" class="btn btn-primary">Submit</button>
+    }
+    else
+    {
+        <button asp-action="Update"
+                class="btn btn-success">
+            Update
+        </button>
+    }
+
+</form>
+
+<hr />
+
+<h3>Student List</h3>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Address</th>
+            <th>Annual Fees</th>
+            <th>PDF</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model.GetStudents)
+        {
+            <tr>
+                <td>@s.Name</td>
+                <td>@s.Email</td>
+                <td>@s.Address</td>
+                <td>@s.AnnualFees</td>
+
+                <td>
+                    @if (s.FileData != null)
+                    {
+                        <a asp-action="ViewFile"
+                           asp-route-id="@s.Id"
+                           target="_blank"
+                           class="btn btn-info btn-sm">
+                            View PDF
+                        </a>
+                    }
+                </td>
+
+                <td>
+                    <a asp-action="GetById"
+                       asp-route-id="@s.Id"
+                       class="btn btn-warning btn-sm">Edit</a>
+
+                    <a asp-action="Delete"
+                       asp-route-id="@s.Id"
+                       class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
